@@ -1,1 +1,2 @@
-Welcome to the INDIHU wiki!
+Welcome to the INDIHU Exhibition wiki!
+
